@@ -1,6 +1,5 @@
 import sys
 import os
-import base64
 from PyQt6.QtWidgets import (QApplication, QMainWindow, QLabel, QVBoxLayout,
                              QHBoxLayout, QWidget, QFileDialog, QPushButton, QDialog)
 from PyQt6.QtGui import QPixmap, QImage, QAction, QFont, QIcon
